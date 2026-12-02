@@ -1,0 +1,11 @@
+{
+  "items": [
+    { "sku": "PHONE-128", "quantity": 1 },
+    { "sku": "CASE-PHONE", "quantity": 1 },
+    { "sku": "CHARGER-20W", "quantity": 1 },
+    { "sku": "CABLE-USB", "quantity": 3 },
+    { "sku": "BUDS-PRO", "quantity": 1 }
+  ],
+  "segment": "EDUCATION",
+  "coupons": ["flash"]
+}

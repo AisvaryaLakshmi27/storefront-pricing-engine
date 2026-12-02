@@ -1,0 +1,38 @@
+{
+  "promotions": [
+    {
+      "id": "EDU-10",
+      "description": "10% education discount on phones and wearables",
+      "type": "category_percent_off", "category": "phones", "percentOff": 10,
+      "segment": "EDUCATION", "group": "headline", "priority": 10
+    },
+    {
+      "id": "PHONE-FLASH-15",
+      "description": "Flash sale: 15% off phones with code FLASH",
+      "type": "category_percent_off", "category": "phones", "percentOff": 15,
+      "coupon": "FLASH", "group": "headline", "priority": 10
+    },
+    {
+      "id": "ACC-B2G1",
+      "description": "Cables: buy 2, get 1 free",
+      "type": "buy_x_get_y_free", "sku": "CABLE-USB", "buy": 2, "free": 1, "priority": 20
+    },
+    {
+      "id": "STARTER-BUNDLE",
+      "description": "Phone + case + charger bundle for 1349.00",
+      "type": "bundle", "items": { "PHONE-128": 1, "CASE-PHONE": 1, "CHARGER-20W": 1 },
+      "bundlePrice": "1349.00", "group": "bundle", "priority": 5
+    },
+    {
+      "id": "SPEND-1500",
+      "description": "S$100 off orders of S$1500 or more",
+      "type": "spend_threshold_off", "threshold": "1500.00", "off": "100.00", "priority": 50
+    },
+    {
+      "id": "AUDIO-HOLIDAY",
+      "description": "Holiday: 20% off audio",
+      "type": "category_percent_off", "category": "audio", "percentOff": 20,
+      "validFrom": "2026-11-20T00:00:00Z", "validUntil": "2027-01-05T00:00:00Z", "priority": 30
+    }
+  ]
+}

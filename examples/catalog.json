@@ -1,0 +1,11 @@
+{
+  "currency": "SGD",
+  "products": [
+    { "sku": "PHONE-128", "name": "Aurora Phone 128GB", "category": "phones", "price": "1299.00" },
+    { "sku": "CASE-PHONE", "name": "Shield Case", "category": "accessories", "price": "49.00" },
+    { "sku": "CHARGER-20W", "name": "Volt Charger 20W", "category": "accessories", "price": "39.00" },
+    { "sku": "BUDS-PRO", "name": "Echo Buds Pro", "category": "audio", "price": "249.00" },
+    { "sku": "WATCH-S", "name": "Pulse Watch S", "category": "wearables", "price": "599.00" },
+    { "sku": "CABLE-USB", "name": "Braided Cable 1m", "category": "accessories", "price": "19.90" }
+  ]
+}
